@@ -1,0 +1,41 @@
+body{
+    background-image: url("bg img.jpg");
+        background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+h1{
+
+  
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20opx;
+
+}
+p{
+    color :black;
+    font-size:30px;    
+}
+:hover
+{
+    transition: 2s;
+}
+button:hover{
+        transform: scale(1.1);
+    background-color:grey ;}
+    button{
+    border-radius: 50px ;
+    width: 95px;
+    height: 50px;
+    color: beige;
+    background-color: burlywood;}
+    a{
+    text-decoration: aliceblue;
+    font-family: calc();
+    color: black;
+   
+}

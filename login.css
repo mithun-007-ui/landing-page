@@ -1,0 +1,43 @@
+body{
+    background-image: url("reg\ 2.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    margin-left: 500px;
+}
+a{
+    text-decoration: aliceblue;
+    font-family: calc();
+    color: black;
+}
+ul
+{
+    background-color: brown;
+    height=250px;
+    width: 300px;
+    border-radius:100px 50px;
+    
+}
+button
+{
+    
+    border-radius: opx ;
+    width: 100px;
+    height: 30px;
+    
+    background-color: burlywood;
+}
+button:hover{
+        transform: scale(1.1);
+    background-color: aqua ;}
+    button:hover{
+        transform: scale(1.1);
+    background-color:grey ;}
+    button{
+        align-content: left;
+
+    border-radius: 50px ;
+    width: 100px;
+    height: 30px;
+    color: beige;
+    background-color: burlywood;}

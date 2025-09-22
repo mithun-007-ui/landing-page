@@ -1,0 +1,34 @@
+/* to edit img size */
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+img{
+    border-radius: 250px 250px 250px;
+    height: 250px;
+    width: 250px;
+    
+
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+}
+img:hover{
+    transform:scale(1.1);
+}
+button:hover{
+        transform: scale(1.1);
+    background-color:grey ;}
+    button{
+    border-radius: 20px ;
+    width: 100px;
+    height: 30px;
+    color: beige;
+    background-color: burlywood;}
+    a{
+    text-decoration: aliceblue;
+    font-family: calc();
+    color: black;
+}

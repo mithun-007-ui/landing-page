@@ -1,0 +1,26 @@
+body{
+    font-size: 20px;
+    background-color: bisque;
+    
+}
+
+img:hover{
+    transform: scale(1.1);
+
+}
+button:hover{
+        transform: scale(1.1);
+    background-color:grey ;}
+    button{
+    border-radius: 50px ;
+    width: 100px;
+    height: 30px;
+    color: beige;
+    background-color: burlywood;}
+    a{
+    text-decoration: aliceblue;
+    font-family: calc();
+    color: black;
+        color: beige;
+
+}

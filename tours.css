@@ -1,0 +1,25 @@
+body{
+    background-image: url(water-8100724_1280.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-size: 30px;
+}
+
+button{
+    background-color:brown;
+    color: azure;
+    
+}
+a{
+    text-decoration: aliceblue;
+    font-family: calc();
+    color: black;
+}
+body h2{
+    padding: 150px;
+    margin-right: 200px;
+    color:black;
+    
+}
+
+

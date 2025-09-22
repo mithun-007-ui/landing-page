@@ -1,0 +1,14 @@
+body{
+    padding:190px ;
+    margin: 0px;
+    background-image: url("bg.jpg");
+}
+
+
+button{
+    width: 200px;
+    height: 40px;
+    border-radius: 40px;
+    transform: scale(1.1);
+
+}
